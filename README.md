@@ -13,11 +13,11 @@ At home I build tools for my own hobbies: anime and manga, learning Japanese, an
 | [Chronos](https://lgrones.github.io/chronos/) | Day.js-style syntax for the Temporal API. Still early. [Source](https://github.com/lgrones/chronos) |
 | [dotfiles](https://github.com/lgrones/dotfiles) | Arch, Hyprland and a [forked Caelestia shell](https://github.com/lgrones/shell) |
 
-**Advent of Code**, one repo per year and not always the same language:
+**Advent of Code**, one repo per year:
 [2015](https://github.com/lgrones/advent-of-code-2015)–[2019](https://github.com/lgrones/advent-of-code-2019) JavaScript ·
 [2020](https://github.com/lgrones/advent-of-code-2020) C# ·
 [2021](https://github.com/lgrones/advent-of-code-2021) Rust ·
-[2022](https://github.com/lgrones/advent-of-code-2022) Lua ·
-[2023](https://github.com/lgrones/advent-of-code-2023) Rust ·
+[2022](https://github.com/lgrones/advent-of-code-2022) a different language every day, 16 in total ·
+[2023](https://github.com/lgrones/advent-of-code-2023) Rust and Go ·
 [2024](https://github.com/lgrones/advent-of-code-2024) C++ ·
 [2025](https://github.com/lgrones/advent-of-code-2025) and [2026](https://github.com/lgrones/advent-of-code-2026) Rust 🦀
